@@ -117,21 +117,28 @@
         });
     </script>
 
-    <!-- Script invio form con EmailJS -->
-    <script>
-        const contactForm = document.getElementById('contact-form');
+<!-- Script invio form con EmailJS -->
+<script>
+  const contactForm = document.getElementById('contact-form');
 
-        contactForm.addEventListener('submit', function(event) {
-            event.preventDefault();
-            const consentCheckbox = document.getElementById('privacy-consent');
-if (!consentCheckbox || !consentCheckbox.checked) {
-    alert('Devi accettare la Privacy Policy prima di inviare il messaggio.');
-    return;
-}
+  contactForm.addEventListener('submit', function(event) {
+    event.preventDefault();
 
+    const consentCheckbox = document.getElementById('privacy-consent');
+    if (!consentCheckbox || !consentCheckbox.checked) {
+      alert('Devi accettare la Privacy Policy prima di inviare il messaggio.');
+      return;
+    }
 
-            emailjs.
-});
+    emailjs.sendForm('IL_TUO_SERVICE_ID', 'IL_TUO_TEMPLATE_ID', this)
+      .then(function() {
+        alert('Messaggio inviato con successo!');
+        contactForm.reset();
+      }, function(error) {
+        console.error('Errore invio EmailJS:', error);
+        alert('Si è verificato un errore durante l\'invio. Riprova più tardi.');
+      });
+  });
 </script>
 
 

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+    <script type="text/javascript" src="https://embeds.iubenda.com/widgets/77ebcae3-e8f9-4706-99ae-611cb61e382b.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Serena Farina | Contatti</title>
@@ -85,6 +86,14 @@
                         <label for="messaggio">Messaggio *</label>
                         <textarea id="messaggio" name="message" rows="4" placeholder="Racconta brevemente il tuo progetto..." required></textarea>
                     </div>
+
+<div class="form-group form-group--consent">
+    <input type="checkbox" id="privacy-consent" name="privacy_consent" required>
+    <label for="privacy-consent">
+        <span>Ho letto e accetto la</span>
+        <a href="https://www.iubenda.com/privacy-policy/73979624" class="iubenda-black iubenda-noiframe iubenda-embed" title="Privacy Policy ">Privacy Policy</a>
+    </label>
+</div>
                     <button type="submit" class="btn-minimal">Invia messaggio →</button>
                 </form>
             </section>
@@ -114,5 +123,28 @@
 
         contactForm.addEventListener('submit', function(event) {
             event.preventDefault();
+            const consentCheckbox = document.getElementById('privacy-consent');
+if (!consentCheckbox || !consentCheckbox.checked) {
+    alert('Devi accettare la Privacy Policy prima di inviare il messaggio.');
+    return;
+}
+
 
             emailjs.
+});
+</script>
+
+
+    <footer style="text-align: center; padding: 32px 16px 32px; font-size: 0.85rem; background-color: #eae6e0">
+    <p style="margin-bottom: 25px;">
+    Serena Farina &middot;
+    <a href="mailto:hello.spazios@gmail.com">hello.spazios@gmail.com</a>
+  </p>
+  <div>
+    <a href="https://www.iubenda.com/privacy-policy/73979624" class="iubenda-black iubenda-noiframe iubenda-embed" title="Privacy Policy ">Privacy Policy</a><script type="text/javascript">(function (w,d) {var loader = function () {var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src="https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s,tag);}; if(w.addEventListener){w.addEventListener("load", loader, false);}else if(w.attachEvent){w.attachEvent("onload", loader);}else{w.onload = loader;}})(window, document);</script>
+  <script type="text/javascript">(function (w,d) {var loader = function () {var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src="https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s,tag);}; if(w.addEventListener){w.addEventListener("load", loader, false);}else if(w.attachEvent){w.attachEvent("onload", loader);}else{w.onload = loader;}})(window, document);</script>
+  </div>  
+</footer>
+
+</body>
+</html>

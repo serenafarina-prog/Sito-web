@@ -1,5 +1,6 @@
 :root {
   --bg-color: #F7F5f0; /* Sfondo */
+  --ft-color: #e8e6e1; /* Footer */
   --text-main: #3b3b3b; /* Testo principale */
   --text-muted: #686868; /* Testi didascalici */
   --accent-color: #9e876e; /* Colore di accento */
@@ -1483,6 +1484,32 @@ h3.cv-item-role {
   color: #000000;
 }
 
+.form-group.form-group--consent {
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+.form-group.form-group--consent input[type=checkbox] {
+  width: auto;
+  margin: 0;
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+.form-group.form-group--consent label {
+  margin: 0;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
 @media screen and (max-width: 768px) {
   .contatti-page .contatti-wrapper {
     padding-top: 130px;
@@ -1499,6 +1526,11 @@ h3.cv-item-role {
 /* ==========================================
    PAGINA SERVIZI - STILE COORDINATO
    ========================================== */
+body,
+footer {
+  background-color: #fdfbf7;
+}
+
 .internal-services-container {
   max-width: 1400px;
   margin: 0 auto;

@@ -122,6 +122,36 @@
     }
 }
 
+.form-group.form-group--consent {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+
+    input[type="checkbox"] {
+        width: auto;
+        margin: 0;
+        flex: 0 0 auto;
+        cursor: pointer;
+    }
+
+    label {
+        margin: 0;
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px;
+        text-transform: none;
+        letter-spacing: normal;
+        font-size: 0.85rem;
+        line-height: 1.4;
+        cursor: pointer;
+    }
+}
+
+
+
 @media screen and (max-width: 768px) {
     .contatti-page {
         .contatti-wrapper {

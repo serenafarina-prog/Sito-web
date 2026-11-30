@@ -218,6 +218,15 @@ body.home-locked {
   max-width: 650px;
 }
 
+.mobile-break {
+  display: none;
+}
+@media (max-width: 767px) {
+  .mobile-break {
+    display: inline;
+  }
+}
+
 .home-section {
   padding: 80px 20px;
   background-color: #fdfbf7;

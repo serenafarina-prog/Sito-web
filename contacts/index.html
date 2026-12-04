@@ -17,12 +17,14 @@
     <link rel="stylesheet" href="../assets/css/style.css"> 
     <link rel="icon" type="image/png" href="../assets/images/favicon SF.png">
 
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script type="text/javascript">
-       (function(){
-          emailjs.init("L4cNc-t4nWU4FieQC");
-       })();
-    </script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+         publicKey: "ZAiuHCBBSFmEPYYdF"
+      });
+   })();
+</script>
 
     <meta name="description" content="Mettiti in contatto con Serena Farina per richiedere informazioni, preventivi o collaborazioni per progetti di interior design e servizi fotografici.">
     <meta property="og:title" content="Contatti | Serena Farina">
@@ -95,6 +97,7 @@
     </label>
 </div>
                     <button type="submit" class="btn-minimal">Invia messaggio →</button>
+                    <p id="form-status" role="status" aria-live="polite" style="display: none; margin-top: 16px; font-size: 0.9rem;"></p>
                 </form>
             </section>
 
@@ -120,27 +123,45 @@
 <!-- Script invio form con EmailJS -->
 <script>
   const contactForm = document.getElementById('contact-form');
+  const submitBtn = contactForm.querySelector('button[type="submit"]');
+  const statusBox = document.getElementById('form-status');
+  const defaultBtnText = submitBtn.textContent;
+
+  function showFormStatus(message, type) {
+    statusBox.textContent = message;
+    statusBox.style.display = 'block';
+    statusBox.style.color = type === 'success' ? '#2f4f2f' : '#8b261d';
+  }
 
   contactForm.addEventListener('submit', function(event) {
     event.preventDefault();
 
     const consentCheckbox = document.getElementById('privacy-consent');
     if (!consentCheckbox || !consentCheckbox.checked) {
-      alert('Devi accettare la Privacy Policy prima di inviare il messaggio.');
+      showFormStatus('Devi accettare la Privacy Policy prima di inviare il messaggio.', 'error');
       return;
     }
 
-    emailjs.sendForm('IL_TUO_SERVICE_ID', 'IL_TUO_TEMPLATE_ID', this)
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Invio in corso...';
+    showFormStatus('Invio del messaggio in corso...', 'success');
+
+    emailjs.sendForm('service_t8q3zux', 'template_5c9agn6', this, {
+      publicKey: 'ZAiuHCBBSFmEPYYdF'
+    })
       .then(function() {
-        alert('Messaggio inviato con successo!');
+        showFormStatus('Messaggio inviato con successo! Ti risponderò il prima possibile.', 'success');
         contactForm.reset();
       }, function(error) {
         console.error('Errore invio EmailJS:', error);
-        alert('Si è verificato un errore durante l\'invio. Riprova più tardi.');
+        showFormStatus('Si è verificato un errore durante l\'invio. Riprova o scrivi a hello.spazios@gmail.com.', 'error');
+      })
+      .finally(function() {
+        submitBtn.disabled = false;
+        submitBtn.textContent = defaultBtnText;
       });
   });
 </script>
-
 
     <footer style="text-align: center; padding: 32px 16px 32px; font-size: 0.85rem; background-color: #eae6e0">
     <p style="margin-bottom: 25px;">
@@ -149,7 +170,6 @@
   </p>
   <div>
     <a href="https://www.iubenda.com/privacy-policy/73979624" class="iubenda-black iubenda-noiframe iubenda-embed" title="Privacy Policy ">Privacy Policy</a><script type="text/javascript">(function (w,d) {var loader = function () {var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src="https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s,tag);}; if(w.addEventListener){w.addEventListener("load", loader, false);}else if(w.attachEvent){w.attachEvent("onload", loader);}else{w.onload = loader;}})(window, document);</script>
-  <script type="text/javascript">(function (w,d) {var loader = function () {var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src="https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s,tag);}; if(w.addEventListener){w.addEventListener("load", loader, false);}else if(w.attachEvent){w.attachEvent("onload", loader);}else{w.onload = loader;}})(window, document);</script>
   </div>  
 </footer>
 

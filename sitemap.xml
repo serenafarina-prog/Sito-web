@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- HOMEPAGE -->
+    <url>
+        <loc>https://spazioserena.it/</loc>
+    </url>
+
+    <!-- PAGINE PRINCIPALI -->
+    <url>
+        <loc>https://spazioserena.it/portfolio/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/servizi/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/contacts/</loc>
+    </url>
+
+    <!-- CATEGORIA INTERIOR DESIGN -->
+    <url>
+        <loc>https://spazioserena.it/portfolio/interior-design/</loc>
+    </url>
+
+    <!-- PROGETTI INTERIOR DESIGN -->
+    <url>
+        <loc>https://spazioserena.it/portfolio/interior-design/Casa-vacanze/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/interior-design/Due-case-in-una/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/interior-design/Ispirazione-giapponese/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/interior-design/NH-HILTON-a-refresh-story/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/interior-design/Pied-%C3%A0-terre/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/interior-design/Restyling-POP/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/interior-design/Swiss-living/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/interior-design/Un-loft-torinese/</loc>
+    </url>
+
+    <!-- CATEGORIA FOTOGRAFIA -->
+    <url>
+        <loc>https://spazioserena.it/portfolio/photography/</loc>
+    </url>
+
+    <!-- PROGETTI FOTOGRAFIA -->
+    <url>
+        <loc>https://spazioserena.it/portfolio/photography/Casa-E/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/photography/Casa-Priscilla/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/photography/Casa-XX/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/photography/Su-in-montagna/</loc>
+    </url>
+    <url>
+        <loc>https://spazioserena.it/portfolio/photography/Un-affaccio-sul-Po/</loc>
+    </url>
+
+</urlset>
